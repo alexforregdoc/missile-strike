@@ -1,0 +1,13 @@
+{
+  "name": "missile-game-3d",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "maplibre-gl": "^3.6.2",
+    "vite": "^5.4.21"
+  }
+}
